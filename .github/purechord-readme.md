@@ -1,8 +1,6 @@
 <div align="center">
 
-<img src="Logo.png" alt="PureChord app icon" width="160" />
-
-# PureChord
+![PureChord](.github/social-preview.png)
 
 **A modern YouTube Music client with clean aesthetics inspired by Apple Music**
 
