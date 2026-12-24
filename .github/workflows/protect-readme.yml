@@ -1,0 +1,25 @@
+name: Protect PureChord README
+
+on:
+  push:
+    branches:
+      - main
+
+permissions:
+  contents: write
+
+jobs:
+  restore-readme:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Restore PureChord README if overwritten by upstream sync
+        run: |
+          if ! cmp -s README.md .github/purechord-readme.md; then
+            cp .github/purechord-readme.md README.md
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git add README.md
+            git commit -m "chore: restore PureChord README after upstream sync"
+            git push
+          fi
