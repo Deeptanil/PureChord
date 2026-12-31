@@ -13,7 +13,7 @@ a fork of
 [![Latest release](https://img.shields.io/github/v/release/Deeptanil/PureChord?style=for-the-badge&labelColor=0d1117)](https://github.com/Deeptanil/PureChord/releases)
 [![License](https://img.shields.io/github/license/Deeptanil/PureChord?style=for-the-badge&labelColor=0d1117)](https://github.com/Deeptanil/PureChord/blob/custom-sponsorblock/LICENSE)
 [![Downloads](https://img.shields.io/github/downloads/Deeptanil/PureChord/total?style=for-the-badge&labelColor=0d1117)](https://github.com/Deeptanil/PureChord/releases)
-[![Upstream](https://img.shields.io/badge/Fork_of-BitChord-blue?style=for-the-badge&labelColor=0d1117)](https://github.com/kushagrasinghx/BitChord)
+[![Upstream](https://img.shields.io/badge/Fork_of-BitChord-blue?style=for-the-badge&labelColor=0d1117)](https://github.com/TeamBitChord/BitChord)
 
 <br/>
 
@@ -22,7 +22,7 @@ a fork of
 <br/>
 
 <a href="https://fmhy.net/mobile#youtube-music" target="_blank" rel="noopener noreferrer"><img src="https://cdn.jsdelivr.net/gh/JMcrafter26/badges@main/src/assets/available/fmhy/cozy.svg" alt="Featured on FMHY" height="55"/></a>
-<a href="https://trendshift.io/repositories/177639?utm_source=repository-badge&amp;utm_medium=badge&amp;utm_campaign=badge-repository-177639" target="_blank" rel="noopener noreferrer"><img src="https://trendshift.io/api/badge/repositories/177639" alt="kushagrasinghx%2FBitChord | Trendshift" width="250" height="55"/></a>
+<a href="https://trendshift.io/repositories/177639?utm_source=repository-badge&amp;utm_medium=badge&amp;utm_campaign=badge-repository-177639" target="_blank" rel="noopener noreferrer"><img src="https://trendshift.io/api/badge/repositories/177639" alt="TeamBitChord%2FBitChord | Trendshift" width="250" height="55"/></a>
 
 </div>
 
@@ -64,6 +64,7 @@ a fork of
 - **Discord Rich Presence** — in-app login, live track/artist/album and progress.
 - **Scrobbling** to Last.fm and ListenBrainz.
 - **Pluggable sources** — add, edit, test and health-check module sources.
+- **Proxy support** — HTTP and SOCKS5 proxies with optional authentication, plus per-source overrides. [Details](docs/PROXY.md).
 
     </td>
     <td width="50%" valign="top">
@@ -71,7 +72,7 @@ a fork of
 #### Experience
 - **Animated album canvas** — motion artwork on the now-playing screen.
 - **Word-synced lyrics** — word/syllable-level highlighting from multiple sources.
-- **Lyrics providers** — credit to [lrc.red](https://lrc.red), [BiniLyrics](https://github.com/binimum), [BetterLyrics](https://github.com/better-lyrics/better-lyrics), [PaxSenix](https://lyrics.paxsenix.org), [LyricsPlus](https://github.com/ibratabian17/YouLyPlus), [SimpMusic](https://github.com/maxrave-dev/SimpMusic), [Unison](https://unison.boidu.dev), [Megalobiz](https://www.megalobiz.com), [KuGou](https://www.kugou.com), [LRCLIB](https://lrclib.net), [Musixmatch](https://www.musixmatch.com) and [Genius](https://genius.com).
+- **Lyrics providers** — credit to [lrc.red](https://lrc.red), [BiniLyrics](https://github.com/binimum), [BetterLyrics](https://github.com/better-lyrics/better-lyrics), [LyricsPlus](https://github.com/ibratabian17/YouLyPlus), [SimpMusic](https://github.com/maxrave-dev/SimpMusic), [Unison](https://unison.boidu.dev), [Megalobiz](https://www.megalobiz.com), [KuGou](https://www.kugou.com), [LRCLIB](https://lrclib.net) and [Genius](https://genius.com).
 - **Dynamic, artwork-driven theming** — Material palette extracted from album art.
 - **Frosted-glass UI** — Telegram-style translucent bars via Haze, Material 3 theming.
 
@@ -98,7 +99,7 @@ a fork of
 
 <a href="https://github.com/Deeptanil/PureChord/releases/latest" target="_blank" rel="noopener noreferrer"><img src="https://cdn.jsdelivr.net/gh/JMcrafter26/badges@main/src/assets/supported/android/cozy.svg" alt="Download for Android" height="55"/></a>
 
-Grab the latest signed APK (`PureChord-v1.9.1-sb.apk` or lighter `PureChord-v1.9.1-sb-arm64-v8a.apk`) from our [Releases](https://github.com/Deeptanil/PureChord/releases) page. Sideloading requires enabling "Install unknown apps" for whichever app you download it with.
+Grab the latest signed APK (`PureChord-v1.12-sb.apk` or lighter `PureChord-v1.12-sb-arm64-v8a.apk`) from our [Releases](https://github.com/Deeptanil/PureChord/releases) page. Sideloading requires enabling "Install unknown apps" for whichever app you download it with.
 
 
 </div>
@@ -106,6 +107,7 @@ Grab the latest signed APK (`PureChord-v1.9.1-sb.apk` or lighter `PureChord-v1.9
 ---
 
 <div align="center">
+
 
 <h1><a id="support"></a>Support</h1>
 
